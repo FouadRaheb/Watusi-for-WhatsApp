@@ -1,13 +1,13 @@
-[WA-SL]: https://fouadraheb.com/dl/storage/ipa/1795522910339-znotq/net.whatsapp.WhatsApp_26.46.72_watusi3_1.3.33_sl.ipa
-[WA-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1795522910339-h22q0/com.fouadraheb.watusi_26.46.72_watusi3_1.3.33_sl.ipa
-[SMB-SL]: https://fouadraheb.com/dl/storage/ipa/1795522910339-qemy1/net.whatsapp.WhatsAppSMB_26.46.72_watusi3_1.3.33_sl.ipa
-[SMB-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1795522910338-nffid/com.fouadraheb.watusiSMB_26.46.72_watusi3_1.3.33_sl.ipa
-[WA-TS]: https://fouadraheb.com/dl/storage/ipa/1795522910338-twz0x/net.whatsapp.WhatsApp_26.46.72_watusi3_1.3.33_ts.ipa
-[SMB-TS]: https://fouadraheb.com/dl/storage/ipa/1795522910338-49i4l/net.whatsapp.WhatsAppSMB_26.46.72_watusi3_1.3.33_ts.ipa
-[WA-TS-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1795522910338-nrqg8/net.whatsapp.WhatsApp_26.46.72_watusi3_1.3.33_ts_noplugs.ipa
-[SMB-TS-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1795522910338-9elzi/net.whatsapp.WhatsAppSMB_26.46.72_watusi3_1.3.33_ts_noplugs.ipa
-[WA-TS-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1795522910337-amqy4/com.fouadraheb.watusi_26.46.72_watusi3_1.3.33_ts.ipa
-[SMB-TS-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1795522910336-2f5qk/com.fouadraheb.watusiSMB_26.46.72_watusi3_1.3.33_ts.ipa
+[WA-SL]: https://fouadraheb.com/dl/storage/ipa/1796718760357-bhnpw/net.whatsapp.WhatsApp_26.47.74_watusi3_1.3.34_sl.ipa
+[WA-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796718760357-hp7c2/com.fouadraheb.watusi_26.47.74_watusi3_1.3.34_sl.ipa
+[SMB-SL]: https://fouadraheb.com/dl/storage/ipa/1796718760357-plh7a/net.whatsapp.WhatsAppSMB_26.47.74_watusi3_1.3.34_sl.ipa
+[SMB-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796718760356-a11x1/com.fouadraheb.watusiSMB_26.47.74_watusi3_1.3.34_sl.ipa
+[WA-TS]: https://fouadraheb.com/dl/storage/ipa/1796718760356-4zofx/net.whatsapp.WhatsApp_26.47.74_watusi3_1.3.34_ts.ipa
+[SMB-TS]: https://fouadraheb.com/dl/storage/ipa/1796718760356-a3mq7/net.whatsapp.WhatsAppSMB_26.47.74_watusi3_1.3.34_ts.ipa
+[WA-TS-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1796718760356-iq77z/net.whatsapp.WhatsApp_26.47.74_watusi3_1.3.34_ts_noplugs.ipa
+[SMB-TS-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1796718760355-c5lqv/net.whatsapp.WhatsAppSMB_26.47.74_watusi3_1.3.34_ts_noplugs.ipa
+[WA-TS-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796718760355-z2ppq/com.fouadraheb.watusi_26.47.74_watusi3_1.3.34_ts.ipa
+[SMB-TS-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796718760354-bi2zi/com.fouadraheb.watusiSMB_26.47.74_watusi3_1.3.34_ts.ipa
 
 [builds-io-watusi]: https://builds.io/apps/watusi/?aid=1025553
 [builds-io-watusi-duplicate]: https://builds.io/apps/duplicatewhatsappwatusi/?aid=1025553
@@ -60,10 +60,10 @@ Add __[https://apt.fouadraheb.com](https://apt.fouadraheb.com)__ to your Cydia/Z
     <sub>The following IPA files have `Plugins` folder deleted and include some fixes to avoid WhatsApp crashing when not signed with proper entitlements and a developer account.</sub>
     | Application | Bundle | Version | Watusi 3 |
     | ------------------ |:---------:|:------:|:------:|
-    | [WhatsApp][WA-SL] | net.whatsapp.WhatsApp | 26.46.72 | 1.3.33 |
-    | [WhatsApp Duplicate][WA-SL-Duplicate] | com.fouadraheb.watusi | 26.46.72 | 1.3.33 |
-    | [WA Business][SMB-SL] | net.whatsapp.WhatsAppSMB | 26.46.72 | 1.3.33 |
-    | [WA Business Duplicate][SMB-SL-Duplicate] | com.fouadraheb.watusiSMB | 26.46.72 | 1.3.33 |
+    | [WhatsApp][WA-SL] | net.whatsapp.WhatsApp | 26.47.74 | 1.3.34 |
+    | [WhatsApp Duplicate][WA-SL-Duplicate] | com.fouadraheb.watusi | 26.47.74 | 1.3.34 |
+    | [WA Business][SMB-SL] | net.whatsapp.WhatsAppSMB | 26.47.74 | 1.3.34 |
+    | [WA Business Duplicate][SMB-SL-Duplicate] | com.fouadraheb.watusiSMB | 26.47.74 | 1.3.34 |
 
     <sup>Stalky, OnlineNotify, and ContactSync tweaks are disabled by default and can be enabled from inside Watusi Settings.</sup>
     
@@ -82,18 +82,18 @@ Add __[https://apt.fouadraheb.com](https://apt.fouadraheb.com)__ to your Cydia/Z
     <sub>The following IPAs binary and plugins are fake-signed with their original entitlements. They do not include any fixes for WhatsApp, so THEY WILL CRASH if not used in TrollStore or not signed with proper certificate and entitlements.</sub>
     | Application | Bundle | Version | Watusi 3 |
     | ------------------ |:---------:|:------:|:------:|
-    | [WhatsApp][WA-TS] | net.whatsapp.WhatsApp | 26.46.72 | 1.3.33 |
-    | [WA Business][SMB-TS] | net.whatsapp.WhatsAppSMB | 26.46.72 | 1.3.33 |
-    | [WhatsApp Duplicate][WA-TS-Duplicate] | com.fouadraheb.watusi | 26.46.72 | 1.3.33 |
-    | [WA Business Duplicate][SMB-TS-Duplicate] | com.fouadraheb.watusiSMB | 26.46.72 | 1.3.33 |
+    | [WhatsApp][WA-TS] | net.whatsapp.WhatsApp | 26.47.74 | 1.3.34 |
+    | [WA Business][SMB-TS] | net.whatsapp.WhatsAppSMB | 26.47.74 | 1.3.34 |
+    | [WhatsApp Duplicate][WA-TS-Duplicate] | com.fouadraheb.watusi | 26.47.74 | 1.3.34 |
+    | [WA Business Duplicate][SMB-TS-Duplicate] | com.fouadraheb.watusiSMB | 26.47.74 | 1.3.34 |
     
     <sup>Stalky, OnlineNotify, and ContactSync tweaks are disabled by default and can be enabled from inside Watusi Settings.</sup>
 
     If you have issues with notifications, try using the below TrollStore IPAs that doesn't inject into WhatsApp extensions. This issue used to happen a few years ago on jailbroken devices (I wrote [this blog](https://blog.fouadraheb.com/posts/service-extension-notifications/#how-they-are-related) post about it back then)
     | Application | Bundle | Version | Watusi 3 |
     | ------------------ |:---------:|:------:|:------:|
-    | [WhatsApp][WA-TS-NoPlugins] | net.whatsapp.WhatsApp | 26.46.72 | 1.3.33 |
-    | [WA Business][SMB-TS-NoPlugins] | net.whatsapp.WhatsAppSMB | 26.46.72 | 1.3.33 |
+    | [WhatsApp][WA-TS-NoPlugins] | net.whatsapp.WhatsApp | 26.47.74 | 1.3.34 |
+    | [WA Business][SMB-TS-NoPlugins] | net.whatsapp.WhatsAppSMB | 26.47.74 | 1.3.34 |
     
 
 ## Sideloading Guides
